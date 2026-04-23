@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0a0a0a&height=180&section=header&text=Carlos%20Amaranto&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=Systems%20Engineer%20%7C%20Junior%20Software%20Engineer&descSize=16&descColor=737373" width="100%" />
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&weight=300&size=14&pause=1000&color=737373&center=true&vCenter=true&random=false&width=600&lines=Cartagena%2C+Colombia+%E2%80%94+Remote;1%2B+year+of+experience+in+PHP%2C+MySQL+%26+JS;Open+to+opportunities)](https://git.io/typing-svg)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0a0a0a&height=180&section=header&text=Carlos%20Amaranto&fontSize=42&fontColor=ffffff&fontAlignY=32&desc=Systems%20Engineer%20%7C%20Junior%20Software%20Engineer&descSize=16&descColor=737373" width="100%" />
 
 <a href="mailto:camarantom@gmail.com"><img src="https://img.shields.io/badge/Email-camarantom%40gmail.com-blue?style=flat-square&logo=gmail&logoColor=white&color=0d1117&labelColor=1e293b" /></a>
 <a href="tel:+573053107210"><img src="https://img.shields.io/badge/Phone-+57%20305%20310%207210-0d1117?style=flat-square&logo=whatsapp&logoColor=25D366&labelColor=1e293b" /></a>
@@ -12,24 +10,24 @@
 
 ---
 
-## 👤 About Me
+## About Me
 
 Systems Engineer graduated from the **University of Cartagena** with over a year of hands-on experience in **PHP**, **MySQL**, and **JavaScript**. Solid technical foundation in software architecture and programming logic, focused on building scalable backend solutions.
 
-> Growth-oriented mindset with a strong interest in **AI-driven logistics** and **high-performance system engineering**.
+Growth-oriented mindset with a strong interest in **AI-driven logistics** and **high-performance system engineering**.
 
 ---
 
-## 💼 Experience
+## Experience
 
 | Role | Organization | Period | Status |
 |------|-------------|--------|--------|
-| **Systems Engineer (Trainee)** | University of Cartagena | Aug 2025 – Present | 🟢 Current |
+| **Systems Engineer (Trainee)** | University of Cartagena | Aug 2025 – Present | Current |
 | **Junior Software Engineer** | Autonomous Projects | Jun 2023 – Sep 2023 | Completed |
 | **Frontend Developer (Freelance)** | Independent Projects | Feb 2023 – Jun 2023 | Completed |
 
 <details>
-<summary><b>📄 View details</b></summary>
+<summary><b>View details</b></summary>
 
 ### Systems Engineer (Trainee) — *University of Cartagena*
 > Applying systems engineering principles in a university setting, contributing to institutional projects and expanding practical expertise in software development.
@@ -50,17 +48,17 @@ Systems Engineer graduated from the **University of Cartagena** with over a year
 
 ---
 
-## 🎓 Education
+## Education
 
 | Degree | Institution | Status |
 |--------|------------|--------|
-| **B.S. Systems Engineering** | University of Cartagena | ✅ Graduated — March 2026 |
+| **B.S. Systems Engineering** | University of Cartagena | Graduated — March 2026 |
 
 > Comprehensive program covering software architecture, algorithms, databases, and systems design with active participation in research and technical projects.
 
 ---
 
-## 🛠 Technical Skills
+## Technical Skills
 
 ### Languages
 <img src="https://img.shields.io/badge/PHP-1%2B%20yr-777BB4?style=flat-square&logo=php&logoColor=white&labelColor=1e293b" />
@@ -90,23 +88,23 @@ Systems Engineer graduated from the **University of Cartagena** with over a year
 
 ---
 
-## 🌐 Languages
+## Languages
 
 | Language | Level |
 |----------|-------|
-| 🇪🇸 Spanish | Native |
-| 🇬🇧 English | A2 Technical |
+| Spanish | Native |
+| English | A2 Technical |
 
 ---
 
-## ⭐ Value Proposition
+## Value Proposition
 
 | What I Bring | Detail |
 |:-------------|:-------|
-| 🕐 **Proven Experience** | Over a year of real-world work with PHP, MySQL, and JavaScript delivering functional solutions |
-| 🔄 **Agile Methodologies** | Specialized focus on Scrum practices for effective collaboration and iterative delivery |
-| 🚛 **Supply Chain Focus** | Passion for supply chain optimization with domain awareness in logistics tech |
-| 🚀 **Startup Ready** | Adaptable and resourceful, ready to integrate into high-performance engineering teams |
+| **Proven Experience** | Over a year of real-world work with PHP, MySQL, and JavaScript delivering functional solutions |
+| **Agile Methodologies** | Specialized focus on Scrum practices for effective collaboration and iterative delivery |
+| **Supply Chain Focus** | Passion for supply chain optimization with domain awareness in logistics tech |
+| **Startup Ready** | Adaptable and resourceful, ready to integrate into high-performance engineering teams |
 
 ---
 
